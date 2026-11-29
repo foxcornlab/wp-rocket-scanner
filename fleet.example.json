@@ -1,0 +1,1 @@
+[{"host":"wp-prod","url":"https://example.com"},{"host":"wp-staging","version":"3.24.1"},{"host":"wp-local","local_dir":"/var/www/html"}]
